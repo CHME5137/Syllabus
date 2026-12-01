@@ -220,7 +220,7 @@ No class. (Fall break runs November 25-29; classes resume Monday November 30.)
 ## Lecture 23 - Tuesday December 1
 
 * Project progress updates: three minutes per team, showing Milestone 1 running
-* Machine Learning
+* Machine learning, the concepts: overfitting, regularisation, model families, evaluating classifiers, and when not to use it
 
 ## Lecture 24 - Friday December 4
 
@@ -231,7 +231,7 @@ First results and a sensitivity analysis on your own model, written into your re
 
 ## Lecture 25 - Tuesday December 8
 
-* Topic to be decided
+* Data analysis and machine learning for real: pandas and scikit-learn on a real process dataset
 
 ## Assignment: Project Presentation
 Project presentation, in class on Friday December 11. [On Canvas](https://northeastern.instructure.com/courses/259534/assignments/3496816).
