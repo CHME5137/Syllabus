@@ -255,7 +255,7 @@ Final project report, and the link to its GitHub repository. Due Thursday Decemb
 For each course objective, where you started and where you are now. Assesses the course, not you; ungraded. Started in class. Due Sunday December 20, 11:59pm. [On Canvas](https://northeastern.instructure.com/courses/259534/assignments/3591648).
 
 ## Assignment: Evidence of learning
-Show, with links to your own work, what you can now do for five of the course objectives. Bonus points only: it can raise your grade but not lower it. Due Sunday December 20, 11:59pm. [On Canvas](https://northeastern.instructure.com/courses/259534/assignments/3591649).
+Show, with links to your own work, what you can now do for up to five of the course objectives. Bonus points only: it can raise your grade but not lower it. Due Sunday December 20, 11:59pm. [On Canvas](https://northeastern.instructure.com/courses/259534/assignments/3591649).
 
 
 ### Homeworks
