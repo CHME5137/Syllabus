@@ -249,7 +249,13 @@ Final project report, and the link to its GitHub repository. Due Thursday Decemb
 
 ## Lecture 28 - Friday December 18
 
-* To be decided. The last class.
+* The last class: the course on one page, a quiz show with questions you write, and pizza.
+
+## Assignment: Course objectives survey
+For each course objective, where you started and where you are now. Assesses the course, not you; ungraded. Started in class. Due Sunday December 20, 11:59pm. [On Canvas](https://northeastern.instructure.com/courses/259534/assignments/3591648).
+
+## Assignment: Evidence of learning
+Show, with links to your own work, what you can now do for five of the course objectives. Bonus points only: it can raise your grade but not lower it. Due Sunday December 20, 11:59pm. [On Canvas](https://northeastern.instructure.com/courses/259534/assignments/3591649).
 
 
 ### Homeworks
